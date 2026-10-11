@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>İletişim · 10. Ulusal Speleoloji Sempozyumu</title>
+  <meta name="description" content="10. Ulusal Speleoloji Sempozyumu iletişim ve organizasyon bilgileri.">
+  <meta name="theme-color" content="#171916">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+
+  <style>
+    .sayfa--iletisim {
+      min-height: 100vh;
+      box-sizing: border-box;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 145px 7vw 75px;
+      position: relative;
+      color: var(--krem, #E8E1D4);
+      background:
+        linear-gradient(
+          rgba(15, 17, 15, 0.48),
+          rgba(15, 17, 15, 0.74)
+        ),
+        url("images/iletisim.jpg") center / cover no-repeat;
+    }
+
+    .iletisim__panel {
+      width: 100%;
+      max-width: 760px;
+      box-sizing: border-box;
+      padding: clamp(28px, 5vw, 52px);
+      background: rgba(23, 25, 22, 0.25);
+      -webkit-backdrop-filter: blur(9px);
+      backdrop-filter: blur(9px);
+      border: 1px solid rgba(232, 225, 212, 0.2);
+      border-top: 3px solid var(--bakir, #B86F48);
+    }
+
+    .iletisim__ana-baslik {
+      margin: 0;
+      color: var(--bakir, #B86F48);
+      font-family: var(--font-vurgu, Georgia, serif);
+      font-size: clamp(2.7rem, 6vw, 4.2rem);
+      font-weight: 400;
+      line-height: 1.1;
+    }
+
+    .iletisim__ana-baslik::after {
+      content: "";
+      display: block;
+      width: 48px;
+      height: 2px;
+      margin: 26px 0;
+      background: var(--bakir, #B86F48);
+    }
+
+    .iletisim__giris {
+      margin: 0 0 34px;
+      color: rgba(232, 225, 212, 0.88);
+      font-size: 1.02rem;
+      line-height: 1.85;
+    }
+
+    .iletisim__blok {
+      padding: 24px 0;
+      border-top: 1px solid rgba(232, 225, 212, 0.22);
+    }
+
+    .iletisim__bolum-baslik {
+      margin: 0 0 12px;
+      color: var(--bakir, #B86F48);
+      font-family: var(--font-vurgu, Georgia, serif);
+      font-size: 1.5rem;
+      font-weight: 400;
+    }
+
+    .iletisim__metin {
+      margin: 0;
+      color: rgba(232, 225, 212, 0.78);
+      font-size: 0.96rem;
+      line-height: 1.85;
+    }
+
+    .iletisim__liste {
+      display: grid;
+      gap: 10px;
+      margin: 14px 0 0;
+      padding-left: 20px;
+      list-style: disc;
+      color: rgba(232, 225, 212, 0.78);
+      font-size: 0.96rem;
+      line-height: 1.85;
+    }
+
+    .iletisim__liste li::marker {
+      color: var(--bakir, #B86F48);
+    }
+
+    .iletisim__liste strong {
+      color: var(--krem, #E8E1D4);
+      font-weight: 500;
+    }
+
+    .iletisim__liste a {
+      color: var(--bakir, #B86F48);
+      text-underline-offset: 4px;
+      overflow-wrap: anywhere;
+    }
+
+    .iletisim__liste-kisi {
+      display: grid;
+      gap: 4px;
+      margin-top: 6px;
+      padding-left: 20px;
+      list-style: disc;
+    }
+
+    .iletisim__kisi {
+      list-style: none;
+    }
+
+    .iletisim__geri {
+      display: inline-block;
+      margin-top: 30px;
+      color: var(--krem, #E8E1D4);
+      text-underline-offset: 5px;
+      transition: color 180ms ease;
+    }
+
+    .iletisim__geri:hover {
+      color: var(--bakir, #B86F48);
+    }
+
+    .iletisim__kaynak {
+      position: absolute;
+      right: 2vw;
+      bottom: 14px;
+      margin: 0;
+      font-size: 0.72rem;
+    }
+
+    .iletisim__kaynak a {
+      color: rgba(232, 225, 212, 0.7);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-color: rgba(232, 225, 212, 0.55);
+      transition: color 180ms ease;
+    }
+
+    .iletisim__kaynak a:hover,
+    .iletisim__kaynak a:focus-visible {
+      color: rgba(232, 225, 212, 1);
+      text-decoration-color: var(--bakir, #B86F48);
+    }
+
+    @media (max-width: 650px) {
+      .sayfa--iletisim {
+        padding: 125px 6vw 50px;
+      }
+
+      .iletisim__panel {
+        padding: 27px 23px;
+        background: rgba(23, 25, 22, 0.35);
+        -webkit-backdrop-filter: blur(5px);
+        backdrop-filter: blur(5px);
+      }
+
+      .iletisim__kaynak {
+        right: 5vw;
+      }
+
+      .iletisim__giris,
+      .iletisim__metin {
+        font-size: 0.93rem;
+      }
+
+      .iletisim__ana-baslik,
+      .iletisim__bolum-baslik {
+        color: var(--krem, #E8E1D4);
+      }
+
+      .iletisim__liste a,
+      .iletisim__geri:hover {
+        color: var(--krem, #E8E1D4);
+      }
+
+      .iletisim__blok {
+        padding: 21px 0;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .iletisim__kaynak a {
+        transition: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <a class="atla" href="#icerik">İçeriğe geç</a>
+
+  <header class="ust" id="ust">
+    <div class="ust__cubuk">
+      <a class="marka" href="index.html" aria-label="Ana sayfa">
+        <span class="marka__no" aria-hidden="true">10.</span>
+        <span class="marka__ad" aria-hidden="true">Ulusal Speleoloji<br>Sempozyumu</span>
+      </a>
+
+      <button
+        class="menu-dugme"
+        type="button"
+        id="menu-dugme"
+        aria-expanded="false"
+        aria-controls="menu"
+      >
+        <span class="menu-dugme__yazi">Menü</span>
+        <span class="menu-dugme__cizgiler" aria-hidden="true"></span>
+      </button>
+
+      <nav class="menu" id="menu" aria-label="Ana menü">
+        <ul class="menu__liste">
+          <li><a class="menu__link" data-no="01" href="sempozyum.html">Sempozyum</a></li>
+          <li><a class="menu__link" data-no="02" href="onemli-tarihler.html">Önemli Tarihler</a></li>
+          <li><a class="menu__link" data-no="03" href="program.html">Program</a></li>
+          <li><a class="menu__link" data-no="04" href="bildiri-gonderimi.html" data-bildiri-link>Bildiri ve Poster Gönderimi</a></li>
+          <li><a class="menu__link" data-no="05" href="kayit.html">Kayıt</a></li>
+          <li><a class="menu__link" data-no="06" href="ulasim-konaklama.html">Ulaşım ve Konaklama</a></li>
+          <li><a class="menu__link" data-no="07" href="iletisim.html" aria-current="page">İletişim</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="sayfa sayfa--iletisim" id="icerik">
+    <article class="iletisim__panel">
+      <h1 class="iletisim__ana-baslik">İletişim</h1>
+
+      <p class="iletisim__giris">
+        10. Ulusal Speleoloji Sempozyumu düzenleme süreci, bildiri
+        gönderimleri, katılım veya konaklama ile ilgili her türlü soru
+        ve öneriniz için bizimle iletişime geçebilirsiniz.
+      </p>
+
+      <section class="iletisim__blok">
+        <h2 class="iletisim__bolum-baslik">Sempozyum organizasyonu</h2>
+        <ul class="iletisim__liste">
+          <li>
+            <strong>E-posta:</strong>
+            <a href="mailto:magara.ege@gmail.com">magara.ege@gmail.com</a>
+          </li>
+          <li>
+            <strong>Kurum:</strong>
+            Ege Üniversitesi Mağara Araştırma Kulübü (EMAK)
+          </li>
+          <li>
+            <strong>Adres:</strong>
+            Ege Üniversitesi Merkez Kampüsü, Bornova / İzmir
+          </li>
+        </ul>
+      </section>
+
+      <section class="iletisim__blok">
+        <h2 class="iletisim__bolum-baslik">Bildiri ve akademik sorular</h2>
+        <p class="iletisim__metin">
+          Organizasyon, bildiri ve lojistik süreçleriyle ilgili doğrudan
+          ekibimize ulaşabilirsiniz:
+        </p>
+        <ul class="iletisim__liste">
+          <li class="iletisim__kisi">
+            <strong>Melikşah Yılmaz</strong>
+            <ul class="iletisim__liste-kisi">
+              <li>Telefon: <a href="tel:+905468719236">+90 546 871 9236</a></li>
+              <li>E-posta: <a href="mailto:meliksah02@hotmail.com">meliksah02@hotmail.com</a></li>
+            </ul>
+          </li>
+          <li class="iletisim__kisi">
+            <strong>Özge Yıldız</strong>
+            <ul class="iletisim__liste-kisi">
+              <li>Telefon: <a href="tel:+905050189562">+90 505 018 9562</a></li>
+              <li>E-posta: <a href="mailto:ozgeyildiiizz@gmail.com">ozgeyildiiizz@gmail.com</a></li>
+            </ul>
+          </li>
+          <li class="iletisim__kisi">
+            <strong>Nevzat Mert Gündoğar</strong>
+            <ul class="iletisim__liste-kisi">
+              <li>Telefon: <a href="tel:+905331437588">+90 533 143 7588</a></li>
+              <li>E-posta: <a href="mailto:nevzat270@gmail.com">nevzat270@gmail.com</a></li>
+            </ul>
+          </li>
+          <li class="iletisim__kisi">
+            <strong>Ümit Günhan</strong>
+            <ul class="iletisim__liste-kisi">
+              <li>Telefon: <a href="tel:+905454299584">+90 545 429 5984</a></li>
+              <li>E-posta: <a href="mailto:gunhan.umit@gmail.com">gunhan.umit@gmail.com</a></li>
+            </ul>
+          </li>
+        </ul>
+      </section>
+
+      <a class="iletisim__geri" href="index.html">← Ana sayfaya dön</a>
+    </article>
+    <p class="iletisim__kaynak">
+      <a href="https://www.pexels.com/@estecarry/" target="_blank" rel="noopener noreferrer">
+        Esteban Carriazo / Pexels
+      </a>
+    </p>
+  </main>
+
+  <div class="bildirim" id="bildirim" role="status" aria-live="polite"></div>
+</body>
+</html>

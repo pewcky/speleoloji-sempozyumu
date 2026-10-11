@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sempozyum Hakkında · 10. Ulusal Speleoloji Sempozyumu</title>
+  <meta
+    name="description"
+    content="10. Ulusal Speleoloji Sempozyumu hakkında bilgi."
+  >
+  <meta name="theme-color" content="#171916">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+<style>
+  /* Arka plan: tam sayfa fotoğraf + hafif karartma */
+  .sayfa--sempozyum {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 130px 6vw 90px;
+    position: relative;
+    color: var(--krem, #E8E1D4);
+    background-color: var(--antrasit, #171916);
+    background-image:
+      linear-gradient(
+        to bottom,
+        rgba(23, 25, 22, 0.35),
+        rgba(23, 25, 22, 0.55)
+      ),
+      url("images/sempozyum-kesif.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+
+  /* Ortadaki yarı saydam panel */
+  .sempozyum__panel {
+    width: 100%;
+    max-width: 760px;
+    padding: clamp(32px, 6vw, 64px);
+    background: rgba(23, 25, 22, 0.25);
+    -webkit-backdrop-filter: blur(9px);
+    backdrop-filter: blur(9px);
+    border: 1px solid rgba(232, 225, 212, 0.16);
+    border-top: 2px solid var(--bakir, #B86F48);
+  }
+
+  @media (min-width: 761px) {
+    .sempozyum__panel {
+      background: rgba(23, 25, 22, 0.5);
+    }
+  }
+
+  .sempozyum__baslik {
+    margin: 0;
+    color: var(--bakir, #B86F48);
+    font-family: var(--font-vurgu, "Caladea", Georgia, serif);
+    font-size: clamp(2.2rem, 4.6vw, 3.6rem);
+    font-weight: 400;
+    line-height: 1.12;
+    letter-spacing: -0.02em;
+  }
+
+  .sempozyum__vurgu-cizgisi {
+    width: 48px;
+    height: 2px;
+    margin: 28px 0;
+    background: var(--bakir, #B86F48);
+  }
+
+  .sempozyum__giris-metni {
+    margin: 0 0 22px;
+    color: rgba(232, 225, 212, 0.92);
+    font-size: 1.08rem;
+    line-height: 1.85;
+  }
+
+  .sempozyum__metin {
+    margin: 0;
+    color: rgba(232, 225, 212, 0.78);
+    font-size: 1rem;
+    line-height: 1.9;
+  }
+
+  .sempozyum__metin + .sempozyum__metin {
+    margin-top: 18px;
+  }
+
+  .sempozyum__bolum-baslik {
+    margin: 34px 0 14px;
+    color: var(--bakir, #B86F48);
+    font-family: var(--font-vurgu, "Caladea", Georgia, serif);
+    font-size: clamp(1.65rem, 3vw, 2.2rem);
+    font-weight: 400;
+    line-height: 1.2;
+  }
+
+  .sempozyum__liste {
+    display: grid;
+    gap: 16px;
+    margin: 0;
+    padding-left: 1.25rem;
+    list-style: disc;
+    color: rgba(232, 225, 212, 0.78);
+    font-size: 1rem;
+    line-height: 1.9;
+  }
+
+  .sempozyum__liste li::marker {
+    color: var(--bakir, #B86F48);
+  }
+
+  .sempozyum__geri {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 40px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--bakir, #B86F48);
+    color: var(--krem, #E8E1D4);
+    font-size: 0.9rem;
+    text-decoration: none;
+    transition: color 180ms ease;
+  }
+
+  .sempozyum__geri:hover {
+    color: var(--bakir, #B86F48);
+  }
+
+  .sempozyum__geri:focus-visible {
+    outline: 2px solid var(--bakir, #B86F48);
+    outline-offset: 5px;
+  }
+
+  /* Fotoğraf kaynağı: sağ alt köşe */
+  .sempozyum__kaynak {
+    position: absolute;
+    right: 2vw;
+    bottom: 14px;
+    margin: 0;
+    font-size: 0.72rem;
+  }
+
+  .sempozyum__kaynak a {
+    color: rgba(232, 225, 212, 0.7);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-color: rgba(232, 225, 212, 0.55);
+    transition: color 180ms ease;
+  }
+
+  .sempozyum__kaynak a:hover,
+  .sempozyum__kaynak a:focus-visible {
+    color: rgba(232, 225, 212, 1);
+    text-decoration-color: var(--bakir, #B86F48);
+  }
+
+  @media (max-width: 760px) {
+    .sayfa--sempozyum {
+      padding: 110px 5vw 70px;
+      align-items: flex-start;
+    }
+
+    .sempozyum__panel {
+      padding: 28px 22px;
+      background: rgba(23, 25, 22, 0.17);
+      -webkit-backdrop-filter: blur(3.2px);
+      backdrop-filter: blur(3.2px);
+    }
+
+    .sempozyum__baslik,
+    .sempozyum__bolum-baslik,
+    .sempozyum__geri:hover {
+      color: var(--krem, #E8E1D4);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .sempozyum__geri,
+    .sempozyum__kaynak a {
+      transition: none;
+    }
+  }
+</style>
+</head>
+<body>
+  <a class="atla" href="#icerik">İçeriğe geç</a>
+  <header class="ust" id="ust">
+    <div class="ust__cubuk">
+      <a
+        class="marka"
+        href="index.html"
+        aria-label="Ana sayfa"
+      >
+        <span class="marka__no" aria-hidden="true">10.</span>
+        <span class="marka__ad" aria-hidden="true">
+          Ulusal Speleoloji<br>Sempozyumu
+        </span>
+      </a>
+      <button
+        class="menu-dugme"
+        type="button"
+        id="menu-dugme"
+        aria-expanded="false"
+        aria-controls="menu"
+      >
+        <span class="menu-dugme__yazi">Menü</span>
+        <span class="menu-dugme__cizgiler" aria-hidden="true"></span>
+      </button>
+      <nav class="menu" id="menu" aria-label="Ana menü">
+        <ul class="menu__liste">
+          <li><a class="menu__link" data-no="01" href="sempozyum.html">Sempozyum</a></li>
+          <li><a class="menu__link" data-no="02" href="onemli-tarihler.html">Önemli Tarihler</a></li>
+          <li><a class="menu__link" data-no="03" href="program.html">Program</a></li>
+          <li><a class="menu__link" data-no="04" href="bildiri-gonderimi.html" data-bildiri-link>Bildiri ve Poster Gönderimi</a></li>
+          <li><a class="menu__link" data-no="05" href="kayit.html">Kayıt</a></li>
+          <li><a class="menu__link" data-no="06" href="ulasim-konaklama.html">Ulaşım ve Konaklama</a></li>
+          <li><a class="menu__link" data-no="07" href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+<main id="icerik" class="sayfa sayfa--sempozyum">
+  <section class="sempozyum__panel" aria-labelledby="sayfa-basligi">
+    <h1 class="sempozyum__baslik" id="sayfa-basligi">
+      Yeraltını Anlamak, Keşfetmek ve Korumak
+    </h1>
+
+    <div class="sempozyum__vurgu-cizgisi" aria-hidden="true"></div>
+
+    <p class="sempozyum__giris-metni">
+      10. Ulusal Speleoloji Sempozyumu; 11–13 Aralık 2026 tarihlerinde
+      Ege Üniversitesi ev sahipliğinde, mağaraların keşfi, araştırılması
+      ve korunması üzerine bilimsel bilgi ile saha deneyimini bir araya
+      getirmek üzere düzenleniyor.
+    </p>
+
+    <p class="sempozyum__metin">
+      Bir ekspedisyonun ve mağara araştırmasının ardındaki emeği çok iyi
+      biliyoruz. Günlerce süren hazırlıkları, zorlu arazi koşullarını, ip
+      başında geçen saatleri ve dondurucu soğukları... Sahada verilen bu
+      emeğin yalnızca kişisel anılarda kalmasını değil yazıya
+      dökülmesini, bilimsel hafızaya kazandırılmasını ve tüm mağaracılık
+      camiasına ulaşmasını amaçlıyoruz.
+    </p>
+
+    <h2 class="sempozyum__bolum-baslik">
+      Araştıran, Üreten ve Gönül Veren Herkese Açık
+    </h2>
+    <p class="sempozyum__metin">
+      Sempozyuma katılmak veya bildiri sunmak için akademik bir unvana
+      ya da profesyonel araştırmacı olma şartına gerek yok. Kulübünüzle
+      haritaladığınız bir mağara sistemi, arazide geliştirdiğiniz bir
+      ölçüm cihazı veya teknik donanım, bir ekspedisyonun keşif ve
+      lojistik raporu, objektifinize yansıyan bir mağara karesi ya da
+      yeraltından ilham alan özgün bir sanat çalışması da bu buluşmanın
+      bir parçası.
+    </p>
+    <p class="sempozyum__metin">
+      Akademisyenlerden bağımsız araştırmacılara, kulüp sporcularından
+      mağaracılığa yeni adım atan hevesli mağaracılara kadar yeraltına
+      gönül veren herkesi bulgularını ve deneyimlerini paylaşmaya davet
+      ediyoruz.
+    </p>
+
+    <h2 class="sempozyum__bolum-baslik">Sempozyumda Neler Var?</h2>
+    <ul class="sempozyum__liste">
+      <li>
+        <strong>ISBN'li Bildiri E-Kitabı:</strong> Sunumu yapılan tüm
+        kısa özetler ile isteğe bağlı genişletilmiş özetler, sempozyum
+        sonrasında yayımlanacak resmî e-kitapta yer alarak kalıcı birer
+        bilimsel kaynağa dönüşecek.
+      </li>
+      <li>
+        <strong>Atölye ve Tartışma Oturumları:</strong> Sunumların 
+        ardından mağara haritalama, kurtarma ve ekspedisyon yönetimi 
+        gibi başlıklarda herkesin söz alabildiği açık tartışma oturumları
+        gerçekleştirilecek.
+      </li>
+      <li>
+        <strong>8. Mehmet Ali Özel Mağara Fotoğrafları Yarışması:</strong>
+        Takvime girmeye hak kazanan fotoğraflar sempozyum boyunca
+        sergilenecek. Sonuçlar fotoğrafçıların katılımıyla düzenlenecek
+        özel bir oturumla duyurulacak.
+      </li>
+      <li>
+        <strong>Saha Buluşması:</strong> Sempozyum oturumları öncesinde 
+        düzenlenecek mağara gezisiyle arazide bir araya geliyoruz.
+      </li>
+    </ul>
+
+    <a class="sempozyum__geri" href="index.html">
+      <span aria-hidden="true">←</span>
+      Ana sayfaya dön
+    </a>
+  </section>
+
+  <p class="sempozyum__kaynak">
+    <a href="https://www.pexels.com/@arthousestudio/" target="_blank" rel="noopener noreferrer">
+      ArtHouse Studio / Pexels
+    </a>
+  </p>
+</main>
+
+  <div
+    class="bildirim"
+    id="bildirim"
+    role="status"
+    aria-live="polite"
+  ></div>
+</body>
+</html>

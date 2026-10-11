@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kayıt · 10. Ulusal Speleoloji Sempozyumu</title>
+  <meta name="description" content="10. Ulusal Speleoloji Sempozyumu katılım ve kayıt bilgileri.">
+  <meta name="theme-color" content="#171916">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+
+  <style>
+    .sayfa--kayit {
+      min-height: 100vh;
+      box-sizing: border-box;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 150px 7vw 80px;
+      position: relative;
+      color: var(--krem, #E8E1D4);
+      background:
+        linear-gradient(
+          rgba(15, 17, 15, 0.48),
+          rgba(15, 17, 15, 0.72)
+        ),
+        url("images/kayit.jpg") center / cover no-repeat;
+    }
+
+    .kayit__panel {
+      width: 100%;
+      max-width: 760px;
+      box-sizing: border-box;
+      padding: clamp(28px, 5vw, 54px);
+      background: rgba(23, 25, 22, 0.25);
+      -webkit-backdrop-filter: blur(9px);
+      backdrop-filter: blur(9px);
+      border: 1px solid rgba(232, 225, 212, 0.2);
+      border-top: 3px solid var(--bakir, #B86F48);
+    }
+
+    .kayit__baslik {
+      margin: 0;
+      color: var(--bakir, #B86F48);
+      font-family: var(--font-vurgu, Georgia, serif);
+      font-size: clamp(2.6rem, 6vw, 4.2rem);
+      font-weight: 400;
+      line-height: 1.1;
+    }
+
+    .kayit__baslik::after {
+      content: "";
+      display: block;
+      width: 48px;
+      height: 2px;
+      margin: 26px 0;
+      background: var(--bakir, #B86F48);
+    }
+
+    .kayit__giris {
+      margin: 0 0 34px;
+      color: rgba(232, 225, 212, 0.88);
+      font-size: 1.05rem;
+      line-height: 1.85;
+    }
+
+    .kayit__bolum {
+      padding: 23px 0;
+      border-top: 1px solid rgba(232, 225, 212, 0.2);
+    }
+
+    .kayit__bolum-baslik {
+      margin: 0 0 10px;
+      color: var(--bakir, #B86F48);
+      font-family: var(--font-vurgu, Georgia, serif);
+      font-size: 1.45rem;
+      font-weight: 400;
+    }
+
+    .kayit__metin {
+      margin: 0;
+      color: rgba(232, 225, 212, 0.78);
+      font-size: 0.98rem;
+      line-height: 1.85;
+    }
+
+    .kayit__liste {
+      display: grid;
+      gap: 12px;
+      margin: 0;
+      padding-left: 20px;
+      list-style: disc;
+      color: rgba(232, 225, 212, 0.78);
+      font-size: 0.98rem;
+      line-height: 1.85;
+    }
+
+    .kayit__liste li::marker {
+      color: var(--bakir, #B86F48);
+    }
+
+    .kayit__liste strong {
+      color: var(--krem, #E8E1D4);
+      font-weight: 500;
+    }
+
+    .kayit__uyari {
+      margin-top: 12px;
+      padding: 18px 20px;
+      border-left: 2px solid var(--bakir, #B86F48);
+      background: rgba(232, 225, 212, 0.06);
+      color: rgba(232, 225, 212, 0.86);
+      font-size: 0.94rem;
+      line-height: 1.8;
+    }
+
+    .kayit__geri {
+      display: inline-block;
+      margin-top: 30px;
+      color: var(--krem, #E8E1D4);
+      text-underline-offset: 5px;
+      transition: color 180ms ease;
+    }
+
+    .kayit__geri:hover {
+      color: var(--bakir, #B86F48);
+    }
+
+    .kayit__kaynak {
+      position: absolute;
+      right: 2vw;
+      bottom: 14px;
+      margin: 0;
+      font-size: 0.72rem;
+    }
+
+    .kayit__kaynak a {
+      color: rgba(232, 225, 212, 0.7);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-color: rgba(232, 225, 212, 0.55);
+      transition: color 180ms ease;
+    }
+
+    .kayit__kaynak a:hover,
+    .kayit__kaynak a:focus-visible {
+      color: rgba(232, 225, 212, 1);
+      text-decoration-color: var(--bakir, #B86F48);
+    }
+
+    @media (max-width: 650px) {
+      .sayfa--kayit {
+        padding: 125px 6vw 50px;
+      }
+
+      .kayit__kaynak {
+        right: 5vw;
+      }
+
+      .kayit__panel {
+        padding: 27px 23px;
+        -webkit-backdrop-filter: blur(5px);
+        backdrop-filter: blur(5px);
+      }
+
+      .kayit__baslik,
+      .kayit__bolum-baslik,
+      .kayit__geri:hover {
+        color: var(--krem, #E8E1D4);
+      }
+
+      .kayit__giris,
+      .kayit__metin {
+        font-size: 0.95rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .kayit__kaynak a {
+        transition: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <a class="atla" href="#icerik">İçeriğe geç</a>
+
+  <header class="ust" id="ust">
+    <div class="ust__cubuk">
+      <a class="marka" href="index.html" aria-label="Ana sayfa">
+        <span class="marka__no" aria-hidden="true">10.</span>
+        <span class="marka__ad" aria-hidden="true">Ulusal Speleoloji<br>Sempozyumu</span>
+      </a>
+
+      <button
+        class="menu-dugme"
+        type="button"
+        id="menu-dugme"
+        aria-expanded="false"
+        aria-controls="menu"
+      >
+        <span class="menu-dugme__yazi">Menü</span>
+        <span class="menu-dugme__cizgiler" aria-hidden="true"></span>
+      </button>
+
+      <nav class="menu" id="menu" aria-label="Ana menü">
+        <ul class="menu__liste">
+          <li><a class="menu__link" data-no="01" href="sempozyum.html">Sempozyum</a></li>
+          <li><a class="menu__link" data-no="02" href="onemli-tarihler.html">Önemli Tarihler</a></li>
+          <li><a class="menu__link" data-no="03" href="program.html">Program</a></li>
+          <li><a class="menu__link" data-no="04" href="bildiri-gonderimi.html" data-bildiri-link>Bildiri ve Poster Gönderimi</a></li>
+          <li><a class="menu__link" data-no="05" href="kayit.html">Kayıt</a></li>
+          <li><a class="menu__link" data-no="06" href="ulasim-konaklama.html">Ulaşım ve Konaklama</a></li>
+          <li><a class="menu__link" data-no="07" href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="sayfa sayfa--kayit" id="icerik">
+    <article class="kayit__panel">
+      <h1 class="kayit__baslik">Kayıt</h1>
+
+      <p class="kayit__giris">
+      10. Ulusal Speleoloji Sempozyumu'na dinleyici, sözlü 
+      sunumcu veya poster katılımcısı olarak yer almak isteyen 
+      herkes için kayıt süreci yakında açılacaktır.
+      </p>
+
+      <section class="kayit__bolum">
+        <h2 class="kayit__bolum-baslik">Katılım bilgileri</h2>
+        <ul class="kayit__liste">
+          <li>
+            <strong>Kimler Katılabilir:</strong>
+            Sempozyum; kulüp sporcularına, araştırmacılara, akademisyenlere
+            ve mağaracılığa ilgi duyan tüm katılımcılara açıktır.
+          </li>
+          <li>
+            <strong>Atölye Seçimi:</strong>
+            12 Aralık Cumartesi günü düzenlenecek interaktif tartışma ve
+            atölye oturumlarının (haritalama, kurtarma, ekspedisyonlar vb.)
+            salon tercihleri kayıt esnasında form üzerinden alınacaktır.
+          </li>
+          <li>
+            <strong>Katılım Belgesi:</strong>
+            Sempozyum oturumlarına katılan tüm kayıtlı katılımcılara
+            katılım belgesi verilecektir.
+          </li>
+        </ul>
+      </section>
+
+      <section class="kayit__bolum">
+        <h2 class="kayit__bolum-baslik">Kayıt ücreti</h2>
+        <ul class="kayit__liste">
+          <li>
+            <strong>Katılım Koşulları:</strong>
+            Kayıt kategorileri, katılım detayları ve varsa ücret bilgisi
+            resmî duyuruyla birlikte kesinleşecektir.
+          </li>
+          <li>
+            <strong>Kayıt Formu:</strong>
+            Çevrim içi başvuru formu açıldığında bağlantı bu sayfaya
+            eklenecektir.
+          </li>
+        </ul>
+      </section>
+
+      <div class="kayit__uyari">
+       Kayıt formu ve başvuru bağlantısı yakında yayımlanacaktır. 
+       Güncel duyurular için sempozyumun resmî iletişim kanallarını takip edebilirsiniz.
+      </div>
+
+      <a class="kayit__geri" href="index.html">← Ana sayfaya dön</a>
+    </article>
+    <p class="kayit__kaynak">
+      <a href="https://www.pexels.com/@francesco-ungaro/" target="_blank" rel="noopener noreferrer">
+        Francesco Ungaro / Pexels
+      </a>
+    </p>
+  </main>
+
+  <div class="bildirim" id="bildirim" role="status" aria-live="polite"></div>
+</body>
+</html>
