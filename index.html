@@ -14,7 +14,7 @@
 </head>
 <body>
   <a class="atla" href="#icerik">İçeriğe geç</a>
-  <header class="ust" id="ust">
+  <header class="ust ust--anasayfa" id="ust">
     <div class="ust__cubuk">
       <a
         class="marka"
@@ -39,12 +39,13 @@
       <nav class="menu" id="menu" aria-label="Ana menü">
         <ul class="menu__liste">
           <li><a class="menu__link" data-no="01" href="sempozyum.html">Sempozyum</a></li>
-          <li><a class="menu__link" data-no="02" href="onemli-tarihler.html">Önemli Tarihler</a></li>
-          <li><a class="menu__link" data-no="03" href="program.html">Program</a></li>
-          <li><a class="menu__link" data-no="04" href="bildiri-gonderimi.html" data-bildiri-link>Bildiri ve Poster Gönderimi</a></li>
-          <li><a class="menu__link" data-no="05" href="kayit.html">Kayıt</a></li>
-          <li><a class="menu__link" data-no="06" href="ulasim-konaklama.html">Ulaşım ve Konaklama</a></li>
-          <li><a class="menu__link" data-no="07" href="iletisim.html">İletişim</a></li>
+          <li><a class="menu__link" data-no="02" href="afis.html">Afiş</a></li>
+          <li><a class="menu__link" data-no="03" href="onemli-tarihler.html">Önemli Tarihler</a></li>
+          <li><a class="menu__link" data-no="04" href="program.html">Program</a></li>
+          <li><a class="menu__link" data-no="05" href="bildiri-gonderimi.html" data-bildiri-link>Bildiri ve Poster Gönderimi</a></li>
+          <li><a class="menu__link" data-no="06" href="kayit.html">Kayıt</a></li>
+          <li><a class="menu__link" data-no="07" href="ulasim-konaklama.html">Ulaşım ve Konaklama</a></li>
+          <li><a class="menu__link" data-no="08" href="iletisim.html">İletişim</a></li>
         </ul>
       </nav>
     </div>
@@ -83,10 +84,17 @@
           <time datetime="2026-12-11">11</time>–<time datetime="2026-12-13">13 Aralık 2026</time>
         </p>
         <div class="hero__eylem">
-          <a class="dugme" href="bildiri-gonderimi.html" data-bildiri-link>
-            <span>Bildiri ve Poster Gönderimi</span>
+          <a class="dugme" href="afis.html">
+            <span>Afiş ve Tasarım</span>
             <span class="dugme__ok" aria-hidden="true"></span>
           </a>
+          <a class="dugme" href="kayit.html">
+            <span>Kayıt</span>
+            <span class="dugme__ok" aria-hidden="true"></span>
+          </a>
+          <p class="hero__kayit-not">
+            Son kayıt: <time datetime="2026-11-29">29 Kasım 2026</time>
+          </p>
         </div>
         <p class="hero__kredi">
           <a
@@ -97,6 +105,7 @@
         </p>
       </div>
     </section>
+
   </main>
   <div class="bildirim" id="bildirim" role="status" aria-live="polite"></div>
 </body>

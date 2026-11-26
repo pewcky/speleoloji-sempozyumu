@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sempozyum Afişi ve Tasarımı · 10. Ulusal Speleoloji Sempozyumu</title>
+  <meta
+    name="description"
+    content="10. Ulusal Speleoloji Sempozyumu afişi ve tasarımı."
+  >
+  <meta name="theme-color" content="#171916">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="atla" href="#icerik">İçeriğe geç</a>
+  <header class="ust" id="ust">
+    <div class="ust__cubuk">
+      <a
+        class="marka"
+        href="index.html"
+        aria-label="10. Ulusal Speleoloji Sempozyumu, ana sayfa"
+      >
+        <span class="marka__no" aria-hidden="true">10.</span>
+        <span class="marka__ad" aria-hidden="true">
+          Ulusal Speleoloji<br>Sempozyumu
+        </span>
+      </a>
+      <button
+        class="menu-dugme"
+        type="button"
+        id="menu-dugme"
+        aria-expanded="false"
+        aria-controls="menu"
+      >
+        <span class="menu-dugme__yazi">Menü</span>
+        <span class="menu-dugme__cizgiler" aria-hidden="true"></span>
+      </button>
+      <nav class="menu" id="menu" aria-label="Ana menü">
+        <ul class="menu__liste">
+          <li><a class="menu__link" data-no="01" href="sempozyum.html">Sempozyum</a></li>
+          <li><a class="menu__link" data-no="02" href="afis.html" aria-current="page">Afiş</a></li>
+          <li><a class="menu__link" data-no="03" href="onemli-tarihler.html">Önemli Tarihler</a></li>
+          <li><a class="menu__link" data-no="04" href="program.html">Program</a></li>
+          <li><a class="menu__link" data-no="05" href="bildiri-gonderimi.html" data-bildiri-link>Bildiri ve Poster Gönderimi</a></li>
+          <li><a class="menu__link" data-no="06" href="kayit.html">Kayıt</a></li>
+          <li><a class="menu__link" data-no="07" href="ulasim-konaklama.html">Ulaşım ve Konaklama</a></li>
+          <li><a class="menu__link" data-no="08" href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="icerik">
+    <section
+      class="bolum bolum--koyu afis"
+      aria-labelledby="afis-baslik"
+      data-afis-src="images/afis-2026.jpg"
+      data-afis-alt="10. Ulusal Speleoloji Sempozyumu afişi: mağarada, kanatlı miğferinin üstünde kafa lambası olan bir Hermes'in kurşun kalem çizimi. 11–13 Aralık 2026, İzmir, Ege Üniversitesi Prof. Dr. Yusuf Vardar MÖTBE Kültür Merkezi."
+    >
+      <div class="afis__ic">
+        <figure class="afis__gorsel">
+          <button class="afis__ac" type="button" data-afis-ac aria-label="Afişi büyüt">
+            <img src="images/afis-2026.jpg" width="1822" height="2576" alt="10. Ulusal Speleoloji Sempozyumu afişi: mağarada, kanatlı miğferinin üstünde kafa lambası olan bir Hermes'in kurşun kalem çizimi. 11–13 Aralık 2026, İzmir, Ege Üniversitesi Prof. Dr. Yusuf Vardar MÖTBE Kültür Merkezi." fetchpriority="high">
+          </button>
+        </figure>
+        <div class="afis__metin">
+          <h1 class="afis__soz" id="afis-baslik">Sempozyum Afişi ve Tasarımı</h1>
+          <p class="afis__not">Bu yıla özel hazırlanan görsel tasarımıyla 10. Ulusal Speleoloji Sempozyumu afişini aşağıdan indirebilir, topluluğunuzla ve arkadaşlarınızla paylaşabilirsiniz.</p>
+          <div class="afis__eylem">
+            <a class="dugme dugme--ikincil" href="images/afis-2026.jpg" download="10-Ulusal-Speleoloji-Sempozyumu-Afis.jpg">
+              <span>Afişi İndir</span>
+              <span class="baglanti__asagi" aria-hidden="true"></span>
+            </a>
+          </div>
+          <a class="afis__geri" href="index.html">← Ana sayfaya dön</a>
+        </div>
+        <figure class="madalyon__ic">
+          <img
+            class="madalyon__gorsel"
+            src="images/madalyon.png"
+            width="1200"
+            height="1200"
+            alt="Kanatlı miğferinde kafa lambası olan Hermes, bir mağarada. Çizimin çevresinde “10. Ulusal Speleoloji Sempozyumu, İzmir – MMXXVI” yazıyor."
+            fetchpriority="high"
+          >
+          <figcaption class="madalyon__kredi">Çizim: Öykü Duru Akpınar</figcaption>
+        </figure>
+      </div>
+      <p class="afis__kaynak">
+        <a href="https://www.pexels.com/@lenzatic/" target="_blank" rel="noopener noreferrer">
+          Roberto Lee Cortes / Pexels
+        </a>
+      </p>
+    </section>
+  </main>
+  <div class="bildirim" id="bildirim" role="status" aria-live="polite"></div>
+</body>
+</html>

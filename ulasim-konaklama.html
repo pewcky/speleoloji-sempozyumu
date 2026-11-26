@@ -96,6 +96,24 @@
       font-weight: 500;
     }
 
+    .ulasim__konum-dugme {
+      display: block;
+      width: fit-content;
+      margin-top: 12px;
+      padding: 10px 18px;
+      background: var(--bakir, #B86F48);
+      color: #171916;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background-color 180ms ease, transform 180ms ease;
+    }
+
+    .ulasim__konum-dugme:hover,
+    .ulasim__konum-dugme:focus-visible {
+      background: #cf835a;
+      transform: translateY(-1px);
+    }
+
     .ulasim__liste-alt {
       display: grid;
       gap: 8px;
@@ -204,12 +222,13 @@
       <nav class="menu" id="menu" aria-label="Ana menü">
         <ul class="menu__liste">
           <li><a class="menu__link" data-no="01" href="sempozyum.html">Sempozyum</a></li>
-          <li><a class="menu__link" data-no="02" href="onemli-tarihler.html">Önemli Tarihler</a></li>
-          <li><a class="menu__link" data-no="03" href="program.html">Program</a></li>
-          <li><a class="menu__link" data-no="04" href="bildiri-gonderimi.html" data-bildiri-link>Bildiri ve Poster Gönderimi</a></li>
-          <li><a class="menu__link" data-no="05" href="kayit.html">Kayıt</a></li>
-          <li><a class="menu__link" data-no="06" href="ulasim-konaklama.html" aria-current="page">Ulaşım ve Konaklama</a></li>
-          <li><a class="menu__link" data-no="07" href="iletisim.html">İletişim</a></li>
+          <li><a class="menu__link" data-no="02" href="afis.html">Afiş</a></li>
+          <li><a class="menu__link" data-no="03" href="onemli-tarihler.html">Önemli Tarihler</a></li>
+          <li><a class="menu__link" data-no="04" href="program.html">Program</a></li>
+          <li><a class="menu__link" data-no="05" href="bildiri-gonderimi.html" data-bildiri-link>Bildiri ve Poster Gönderimi</a></li>
+          <li><a class="menu__link" data-no="06" href="kayit.html">Kayıt</a></li>
+          <li><a class="menu__link" data-no="07" href="ulasim-konaklama.html" aria-current="page">Ulaşım ve Konaklama</a></li>
+          <li><a class="menu__link" data-no="08" href="iletisim.html">İletişim</a></li>
         </ul>
       </nav>
     </div>
@@ -228,9 +247,16 @@
           </li>
           <li>
             <strong>Salon Bilgisi:</strong>
-            Sunumların ve oturumların yapılacağı salon ve bina
-            yönlendirmeleri, program akışıyla birlikte bu sayfadan
-            duyurulacaktır.
+            Sunumlar ve oturumlar EÜ Prof. Dr. Yusuf Vardar -MÖTBE- Kültür Merkezi'nde
+            gerçekleştirilecektir.
+            <a
+              class="ulasim__konum-dugme"
+              href="https://share.google/EyHPJ8UWdEfzEAzZY"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              EÜ Prof. Dr. Yusuf Vardar -MÖTBE- Kültür Merkezi Konumu →
+            </a>
           </li>
         </ul>
       </section>
@@ -309,8 +335,10 @@
           </li>
           <li>
             <strong>Diğer Seçenekler:</strong>
-            Görüşülmekte olan diğer olası konaklama alternatifleri ve
-            ayrıntılar kesinleştikçe bu sayfada güncellenecektir.
+            <a href="https://sksdb.ege.edu.tr/tr-4609/konukevi.html" target="_blank" rel="noopener noreferrer">
+              Ege Üniversitesi Konukevi
+            </a>
+            hakkında bilgi alabilirsiniz.
           </li>
         </ul>
       </section>
