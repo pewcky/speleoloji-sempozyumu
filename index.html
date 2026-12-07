@@ -11,6 +11,91 @@
   <meta name="theme-color" content="#171916">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/main.js" defer></script>
+  <style>
+    .hero__yonetim {
+      margin-top: 18px;
+      padding: 14px 0 14px 16px;
+      border-left: 1px solid rgba(183, 170, 150, 0.38);
+      background: linear-gradient(90deg, rgba(23, 25, 22, 0.46), transparent);
+    }
+
+    .hero__yonetim-grup + .hero__yonetim-grup {
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px solid rgba(232, 225, 212, 0.09);
+    }
+
+    .hero__yonetim h2 {
+      margin: 0 0 4px;
+      color: var(--bakir, #B86F48);
+      font-family: var(--font-vurgu, "Caladea", Georgia, serif);
+      font-size: 0.86rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      line-height: 1.2;
+      text-transform: uppercase;
+    }
+
+    .hero__yonetim p {
+      margin: 0;
+      color: rgba(232, 225, 212, 0.88);
+      font-size: 0.79rem;
+      line-height: 1.35;
+    }
+
+    .hero__oturumlar {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: 8px;
+      row-gap: 1px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .hero__oturumlar li {
+      color: rgba(232, 225, 212, 0.88);
+      font-size: 0.74rem;
+      line-height: 1.28;
+    }
+
+    .hero__bilimkurulu {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      columns: 2;
+      column-gap: 8px;
+    }
+
+    .hero__bilimkurulu li {
+      break-inside: avoid;
+      color: rgba(232, 225, 212, 0.88);
+      font-size: 0.74rem;
+      line-height: 1.28;
+    }
+
+    @media (min-width: 900px) {
+      .hero__yonetim {
+        grid-area: yonetim;
+        justify-self: end;
+        align-self: start;
+        width: 22.2rem;
+        margin: 0;
+      }
+    }
+
+    @media (max-width: 899px) {
+      .hero__yonetim {
+        max-width: 28rem;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .hero__yonetim {
+        padding: 14px;
+      }
+    }
+  </style>
 </head>
 <body>
   <a class="atla" href="#icerik">İçeriğe geç</a>
@@ -75,6 +160,43 @@
       <span class="hero__olcek" aria-hidden="true"></span>
       <div class="hero__ic">
         <p class="hero__kurum">Ege Üniversitesi</p>
+        <aside class="hero__yonetim" aria-label="Sempozyum yöneticileri">
+          <div class="hero__yonetim-grup">
+            <h2>OTURUM BAŞKANLARI</h2>
+            <ol class="hero__oturumlar">
+              <li>Tarkan Yorulmaz</li>
+              <li>Tolga Ayzıt</li>
+              <li>Mert Elverici</li>
+              <li>Ahmet Uhri</li>
+              <li>Ümit Günhan</li>
+              <li>Atilla Batmaz</li>
+              <li>Ali Hakan Eğilmez</li>
+              <li>Mustafa Samur</li>
+            </ol>
+          </div>
+          <div class="hero__yonetim-grup">
+            <h2>Sempozyum Başkanı</h2>
+            <p>Doç. Dr. Ahmet Uhri</p>
+          </div>
+          <div class="hero__yonetim-grup">
+            <h2>Bilim Kurulu Başkanı</h2>
+            <p>Doç. Dr. Mehmet Oruç Baykara</p>
+          </div>
+          <div class="hero__yonetim-grup">
+            <h2>Bilim Kurulu</h2>
+            <ul class="hero__bilimkurulu">
+              <li>Dr. Kadir Boğaç Kunt</li>
+              <li>Dr. Tolga Ayzit</li>
+              <li>Dr. Koray Törk</li>
+              <li>Prof. Dr. Mehmet Sait Taylan</li>
+              <li>Bülent Erdem</li>
+              <li>Doç. Dr. Ahmet Uhri</li>
+              <li>Ali Hakan Eğilmez</li>
+              <li>Doç. Dr. Tarkan Yorulmaz</li>
+              <li>Dr. Kadriye Büşra Karatay</li>
+            </ul>
+          </div>
+        </aside>
         <h1 class="hero__baslik" id="hero-baslik">
           <span><span class="hero__no">10.</span> Ulusal</span>
           <span>Speleoloji</span>
