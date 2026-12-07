@@ -216,6 +216,26 @@
       overflow-wrap: anywhere;
     }
 
+    .program__atolyeler {
+      display: grid;
+      gap: 8px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .program__atolyeler li {
+      padding: 8px 0;
+      color: rgba(232, 225, 212, 0.92);
+      font-size: 0.92rem;
+      line-height: 1.55;
+      border-top: 1px solid rgba(232, 225, 212, 0.08);
+    }
+
+    .program__atolyeler li:first-child {
+      border-top: 0;
+    }
+
     .program__sunum-yazar {
       color: var(--mineral, #B7AA96);
       font-size: 0.78rem;
@@ -537,7 +557,7 @@
           <time class="program__saat">09:00–09:30</time>
           <div class="program__icerik">
             <h2 class="program__oturum-baslik">Açılış Konuşmaları</h2>
-            <p class="program__sunum-baslik">Sempozyum Başkanlığı</p>
+            <p class="program__sunum-baslik">Ahmet Uhri</p>
           </div>
         </article>
         <article class="program__oturum">
@@ -564,7 +584,7 @@
           <time class="program__saat">10:30–11:00</time>
           <div class="program__icerik">
             <h2 class="program__oturum-baslik">Fotoğraf Yarışması Sunumu ve Ödül Takdimi</h2>
-            <p class="program__sunum-baslik">Sempozyum Fotoğraf Seçkisi</p>
+            <p class="program__sunum-baslik">Gamze Özbay</p>
           </div>
         </article>
         <article class="program__ara">
@@ -574,7 +594,7 @@
         <article class="program__oturum">
           <time class="program__saat">11:15–12:35</time>
           <div class="program__icerik">
-            <h2 class="program__oturum-baslik">2. Oturum — Jeoloji ve Teknoloji · 4 Sunum</h2>
+            <h2 class="program__oturum-baslik">2. Oturum — Jeoloji ve Jeomorfoloji · 4 Sunum</h2>
             <ul class="program__sunumlar">
               <li class="program__sunum"><p class="program__sunum-baslik">Taşeli’nin Kalbine İniş: Morca Düdeni’nin Jeolojisi ve Speleojenezi</p><p class="program__sunum-yazar"><strong>Ümit Günhan</strong></p></li>
               <li class="program__sunum"><p class="program__sunum-baslik">Doğu Akdeniz’in Küresel İklim Bağlantılarını Kaydeden Bir Mağara: Dim Mağarası (Alanya, Antalya)</p><p class="program__sunum-yazar"><strong>Mehmet Oruç Baykara</strong>Chuan-Chou Shen, Ezgi Ünal İmer, Selahattin Akşit, Umay Oğuzhanoğlu Akay, Hasan Akpınar, Olcay İpek, Deniz Özgür, Dominik Fleitmann</p></li>
@@ -592,7 +612,7 @@
           <div class="program__icerik">
             <h2 class="program__oturum-baslik">3. Oturum — Biyospeleoloji II · 4 Sunum</h2>
             <ul class="program__sunumlar">
-              <li class="program__sunum"><p class="program__sunum-baslik">Lömbürdekini Mağarası’nın (Kalecik-Ankara) Yarasalar Tarafından Dönemsel Tünek Kullanımı</p><p class="program__sunum-yazar"><strong>Kübra Keser</strong>Tarkan Yorulmaz</p></li>
+              <li class="program__sunum"><p class="program__sunum-baslik">Lömbürdekini Mağarası’nın (Kalecik-Ankara) Yarasalar Tarafından Dönemsel Kullanımı</p><p class="program__sunum-yazar"><strong>Kübra Keser</strong>Tarkan Yorulmaz</p></li>
               <li class="program__sunum"><p class="program__sunum-baslik">Mağara Ekosistemlerinde Biyoçeşitliliğin Çevresel DNA ile Analizi</p><p class="program__sunum-yazar"><strong>Yağmur Acer</strong>Emre Keskin</p></li>
               <li class="program__sunum"><p class="program__sunum-baslik">Yarasaların İklimsel Adaptasyon Mekanizmaları</p><p class="program__sunum-yazar"><strong>Gamze Özbay</strong></p></li>
               <li class="program__sunum"><p class="program__sunum-baslik">Türkiye Mağaralarından Memeli İzleri</p><p class="program__sunum-yazar"><strong>Kübra Keser</strong>Tarkan Yorulmaz</p></li>
@@ -604,19 +624,28 @@
           <div class="program__icerik"><p>Çay / Kahve Arası</p></div>
         </article>
         <article class="program__oturum">
-          <time class="program__saat">15:10–16:10</time>
+          <time class="program__saat">15:10–16:30</time>
           <div class="program__icerik">
-            <h2 class="program__oturum-baslik">4. Oturum — Tarih, Teknoloji ve Sosyal · 3 Sunum</h2>
+            <h2 class="program__oturum-baslik">4. Oturum — Dokümantasyon, Koruma ve Güvenlik · 4 Sunum</h2>
             <ul class="program__sunumlar">
               <li class="program__sunum"><p class="program__sunum-baslik">Türkiye Speleoloji (Mağarabilim) Kaynakçası</p><p class="program__sunum-yazar"><strong>Bülent Erdem</strong></p></li>
               <li class="program__sunum"><p class="program__sunum-baslik">TABAN Mağara Veri Tabanının Yenilenen Web ve Mobil Uygulamaları</p><p class="program__sunum-yazar"><strong>Yaman Özakın</strong>Umut Özil, Eren Gül</p></li>
+              <li class="program__sunum"><p class="program__sunum-baslik">Yarımburgaz Mağarasında Tahribat ve Koruma Önerileri</p><p class="program__sunum-yazar"><strong>Zeynep Kelpetin</strong>Gülşen Küçükali Üstün, Metin Albukrek, Emre Kuruçayırlı, Şengül G. Aydıngün, Haldun Aydıngün, Ayberk Enez, Ali Hakan Eğilmez, Berk Üstün, Cevdet Akbulat, Murat Akbaytürk, Mustafa Ünal, Özlem Kaya</p></li>
               <li class="program__sunum"><p class="program__sunum-baslik">Güvenli Mağaracılık İçin Güvenli Ortam</p><p class="program__sunum-yazar"><strong>Büşra Ayhan</strong></p></li>
             </ul>
           </div>
         </article>
         <article class="program__oturum">
-          <time class="program__saat">16:10–17:10</time>
-          <div class="program__icerik"><h2 class="program__oturum-baslik">Atölyeler</h2><p class="program__sunum-baslik">Uygulamalı sempozyum atölyeleri</p></div>
+          <time class="program__saat">16:30–17:30</time>
+          <div class="program__icerik">
+            <h2 class="program__oturum-baslik">Atölyeler</h2>
+            <ul class="program__atolyeler">
+              <li>Kurtarma Teknikleri ve Yapılmış Kurtarmalar</li>
+              <li>Haritalama Uygulamaları</li>
+              <li>Kadın+ Farkındalık Atölyesi</li>
+              <li>Öğrenci Topluluklarının Güncel Problemleri</li>
+            </ul>
+          </div>
         </article>
         <article class="program__ara">
           <time class="program__saat">19:30–...</time>
@@ -627,7 +656,7 @@
       <section class="program__gun program__gun--2" aria-label="13 Aralık 2026 programı">
         <article class="program__oturum">
           <time class="program__saat">09:00–09:30</time>
-          <div class="program__icerik"><h2 class="program__oturum-baslik">Açılış Konuşması</h2><p class="program__sunum-baslik">Federasyon Başkanlığı</p></div>
+          <div class="program__icerik"><h2 class="program__oturum-baslik">Açılış Konuşması</h2><p class="program__sunum-baslik">Bülent Genç</p></div>
         </article>
         <article class="program__oturum">
           <time class="program__saat">09:30–10:50</time>
@@ -646,42 +675,42 @@
           <div class="program__icerik"><p>Çay / Kahve Arası</p></div>
         </article>
         <article class="program__oturum">
-          <time class="program__saat">11:05–12:05</time>
+          <time class="program__saat">11:05–12:25</time>
           <div class="program__icerik">
-            <h2 class="program__oturum-baslik">6. Oturum — Arkeoloji · 3 Sunum</h2>
+            <h2 class="program__oturum-baslik">6. Oturum — Arkeoloji · 4 Sunum</h2>
             <ul class="program__sunumlar">
-              <li class="program__sunum"><p class="program__sunum-baslik">Ayvat Su İletim Tüneli, İstanbul</p><p class="program__sunum-yazar"><strong>Ali Hakan Eğilmez</strong>Ümit Günhan</p></li>
+              <li class="program__sunum"><p class="program__sunum-baslik">Kırk Çeşme Su Temin Tünelleri, İstanbul</p><p class="program__sunum-yazar"><strong>Ali Hakan Eğilmez</strong>Ümit Günhan</p></li>
               <li class="program__sunum"><p class="program__sunum-baslik">Antik Çağ’da Mağaraların Kutsal Alan Olarak Kullanımı</p><p class="program__sunum-yazar"><strong>Kadir İmal</strong></p></li>
               <li class="program__sunum"><p class="program__sunum-baslik">Çakmak Savunma Hattı, Çatalca İstanbul</p><p class="program__sunum-yazar"><strong>Ali Hakan Eğilmez</strong>İlker Gürbüz</p></li>
+              <li class="program__sunum"><p class="program__sunum-baslik">Yarımburgaz Mağarası’nda Yeni Galerilerin Keşfi ve Haritalanması</p><p class="program__sunum-yazar"><strong>Metin Albukrek</strong>Gülşen Küçükali Üstün</p></li>
             </ul>
           </div>
         </article>
         <article class="program__ara">
-          <time class="program__saat">12:05–12:20</time>
-          <div class="program__icerik"><p>Çay / Kahve Arası</p></div>
+          <time class="program__saat">12:25–13:25</time>
+          <div class="program__icerik"><p>Öğle Arası</p></div>
         </article>
         <article class="program__oturum">
-          <time class="program__saat">12:20–13:40</time>
+          <time class="program__saat">13:25–14:45</time>
           <div class="program__icerik">
             <h2 class="program__oturum-baslik">7. Oturum — Ekspedisyonlar · 4 Sunum</h2>
             <ul class="program__sunumlar">
               <li class="program__sunum"><p class="program__sunum-baslik">Ümitli Yaylası Mağaracılık Potansiyeli ve Ekspedisyon Faaliyetleri: Keçili ve Omalas Mağaraları</p><p class="program__sunum-yazar"><strong>Arven Ayyıldız</strong></p></li>
               <li class="program__sunum"><p class="program__sunum-baslik">Katır Gölleri Mağarası Araştırması</p><p class="program__sunum-yazar"><strong>Eylül Horoz</strong>Gamze Özbay</p></li>
-              <li class="program__sunum"><p class="program__sunum-baslik">Yarımburgaz Mağarası’nda Yeni Galerilerin Keşfi ve Haritalanması</p><p class="program__sunum-yazar"><strong>Gülşen Küçükali Üstün</strong></p></li>
+              <li class="program__sunum"><p class="program__sunum-baslik">Gıççekecek Mağarası’nda 2025 Yılı Keşif ve Araştırma Faaliyetleri</p><p class="program__sunum-yazar"><strong>Furkan Varol</strong></p></li>
               <li class="program__sunum"><p class="program__sunum-baslik">2025 Asya Seferi (Boy-buloq)</p><p class="program__sunum-yazar"><strong>Melikşah Yılmaz, Ümit Günhan</strong></p></li>
             </ul>
           </div>
         </article>
         <article class="program__ara">
-          <time class="program__saat">13:40–14:40</time>
-          <div class="program__icerik"><p>Öğle Yemeği</p></div>
+          <time class="program__saat">14:45–15:00</time>
+          <div class="program__icerik"><p>Çay / Kahve Arası</p></div>
         </article>
         <article class="program__oturum">
-          <time class="program__saat">14:40–15:40</time>
+          <time class="program__saat">15:00–15:40</time>
           <div class="program__icerik">
-            <h2 class="program__oturum-baslik">8. Oturum — Koruma, Sosyal ve Edebiyat · 3 Sunum</h2>
+            <h2 class="program__oturum-baslik">8. Oturum — Sosyal ve Edebiyat · 2 Sunum</h2>
             <ul class="program__sunumlar">
-              <li class="program__sunum"><p class="program__sunum-baslik">Yarımburgaz Mağarasında Tahribat ve Koruma Önerileri</p><p class="program__sunum-yazar"><strong>Gülşen Küçükali Üstün</strong>Zeynep Kelpetin, Metin Albukrek, Emre Kuruçayırlı, Şengül G. Aydıngün, Haldun Aydıngün, Ayberk Enez, Ali Hakan Eğilmez, Berk Üstün, Cevdet Akbulat, Murat Akbaytürk, Mustafa Ünal, Özlem Kaya</p></li>
               <li class="program__sunum"><p class="program__sunum-baslik">Mağaracılık ve Ekstrem Sporlarda Katılım ve Sürdürme Motivasyonları - Neden Mağaracıyız?</p><p class="program__sunum-yazar"><strong>Aşkın Ayşe Su Karakulak</strong>Çağla Canoğlu, Zeynep Yüksel</p></li>
               <li class="program__sunum"><p class="program__sunum-baslik">Mağaranın Hafızası: Suskun Tanrılar Mağarası Romanında Speleoloji, Mitoloji ve Edebiyat</p><p class="program__sunum-yazar"><strong>Gülşen Küçükali Üstün</strong></p></li>
             </ul>
@@ -693,7 +722,7 @@
         </article>
         <article class="program__oturum">
           <time class="program__saat">16:10–16:55</time>
-          <div class="program__icerik"><h2 class="program__oturum-baslik">Kapanış Forumu ve Teşekkür Belgesi Takdimi</h2><p class="program__sunum-baslik">Genel değerlendirme ve gelecek dönem gündemi</p></div>
+          <div class="program__icerik"><h2 class="program__oturum-baslik">Kapanış Forumu: Değerlendirme ve 11. Sempozyuma Doğru...</h2></div>
         </article>
       </section>
 
