@@ -76,9 +76,10 @@
 
     @media (min-width: 900px) {
       .hero__yonetim {
-        grid-area: yonetim;
-        justify-self: end;
-        align-self: start;
+        position: absolute;
+        top: calc(var(--nav-yukseklik, 88px) + 1.75rem);
+        right: var(--kenar, 5vw);
+        z-index: 5;
         width: 22.2rem;
         margin: 0;
       }
