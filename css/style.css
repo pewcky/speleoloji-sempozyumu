@@ -704,7 +704,7 @@ a {
       "tarih   ."
       "eylem   kredi";
     column-gap: var(--s-8);
-    row-gap: var(--s-6);
+    row-gap: var(--s-4);
     align-items: end;
     padding: calc(var(--nav-yukseklik) + var(--s-6)) var(--kenar) clamp(2rem, 5.5vh, 3.75rem);
   }
@@ -715,7 +715,6 @@ a {
   .hero__eylem   { grid-area: eylem; }
   .hero__tarih   {
     grid-area: tarih;
-    grid-column: 1 / -1;
     justify-self: start;
     align-self: center;
     margin-top: var(--s-3);
